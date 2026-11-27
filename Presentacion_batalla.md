@@ -2,7 +2,7 @@
 ## Archivos del Programa
 <img width="292" height="414" alt="Captura de pantalla 2026-11-27 142544" src="https://github.com/user-attachments/assets/0b7472dc-1089-435b-8ce4-c6c7514bec15" />
 
-Para cumplir con los requisitos de modularizarían y distribución de tareas dividí el proyecto en una serie de archivos .c y .h cuya función voy a explicar a continuación: 
+Para cumplir con los requisitos de modularización y distribución de tareas dividí el proyecto en una serie de archivos .c y .h cuya función voy a explicar a continuación: 
 ### main.c :
 main siembra rand() con time(NULL), abre la ventana de Raylib desactivando ESC como tecla de salida directa, apunta a 60 FPS, inicializa App, ejecuta app_frame mientras la ventana esté abierta y app.quit sea falso, y al terminar libera la memoria con app_free y cierra la ventana con CloseWindow.
                                                                                                                                                                                                                                                                                                           
